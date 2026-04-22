@@ -1,5 +1,7 @@
 import numpy as np
 
+import utils.transport
+import utils.session
 def cpo_projection(policy_grad, cost_grad, cost_limit=0.1, current_cost=0.5):
     # CPO: Solving the constrained optimization problem
     # Maximize Reward Grad s.t. Cost < Limit
